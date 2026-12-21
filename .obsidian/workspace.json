@@ -4,375 +4,362 @@
     "type": "split",
     "children": [
       {
-        "id": "38a1e48a710f673f",
-        "type": "tabs",
+        "id": "1bf7157394ed9067",
+        "type": "split",
         "children": [
           {
-            "id": "c13e45738b213c35",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "TEST/test1/那什么的obsidian的快捷键.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "那什么的obsidian的快捷键"
-            }
+            "id": "3214a12e2f0bd57b",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "e74212e3db7f78f0",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "file:C:/Users/youmo/Desktop/C++期末上机模拟_学生卷(1).md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "C++期末上机模拟_学生卷(1)"
+                }
+              }
+            ]
           },
           {
-            "id": "088059beeae241a4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "学习计算机（简略版）/一.软件开发流程.md",
-                "mode": "source",
-                "source": false
+            "id": "38a1e48a710f673f",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "c13e45738b213c35",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "TEST/test1/那什么的obsidian的快捷键.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "那什么的obsidian的快捷键"
+                }
               },
-              "icon": "lucide-file",
-              "title": "一.软件开发流程"
-            }
-          },
-          {
-            "id": "eb4e781061a6c6c8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "习概pre/芯片封锁下中国AI的破局之道 --- 板块二.md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "088059beeae241a4",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "学习计算机（简略版）/一.软件开发流程.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "一.软件开发流程"
+                }
               },
-              "icon": "lucide-file",
-              "title": "芯片封锁下中国AI的破局之道 --- 板块二"
-            }
-          },
-          {
-            "id": "468f1ce34e6eeb49",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/程序设计---讲解师/C++内存&指针(1).md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "eb4e781061a6c6c8",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "习概pre/芯片封锁下中国AI的破局之道 --- 板块二.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "芯片封锁下中国AI的破局之道 --- 板块二"
+                }
               },
-              "icon": "lucide-file",
-              "title": "C++内存&指针(1)"
-            }
-          },
-          {
-            "id": "3ea71f19c6536c84",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/程序设计---讲解师/C++期中总结.md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "468f1ce34e6eeb49",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "file:C:/Users/youmo/Desktop/程序设计---讲解师/C++内存&指针(1).md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "C++内存&指针(1)"
+                }
               },
-              "icon": "lucide-file",
-              "title": "C++期中总结"
-            }
-          },
-          {
-            "id": "e201db50f7411c30",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/程序设计---讲解师/C++内存&指针(1).md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "3ea71f19c6536c84",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "file:C:/Users/youmo/Desktop/程序设计---讲解师/C++期中总结.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "C++期中总结"
+                }
               },
-              "icon": "lucide-file",
-              "title": "C++内存&指针(1)"
-            }
-          },
-          {
-            "id": "5eeca0e6e4402783",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/C++期末试卷.md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "e201db50f7411c30",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "file:C:/Users/youmo/Desktop/程序设计---讲解师/C++内存&指针(1).md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "C++内存&指针(1)"
+                }
               },
-              "icon": "lucide-file",
-              "title": "C++期末试卷"
-            }
-          },
-          {
-            "id": "bdffe71fe93c682c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/C++期末试卷.md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "5eeca0e6e4402783",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "file:C:/Users/youmo/Desktop/C++期末试卷.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "C++期末试卷"
+                }
               },
-              "icon": "lucide-file",
-              "title": "C++期末试卷"
-            }
-          },
-          {
-            "id": "50090362fc20044a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/C++期末试卷.md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "bdffe71fe93c682c",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "file:C:/Users/youmo/Desktop/C++期末试卷.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "C++期末试卷"
+                }
               },
-              "icon": "lucide-file",
-              "title": "C++期末试卷"
-            }
-          },
-          {
-            "id": "9957fcc61fd6a374",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/C++期末试卷.md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "50090362fc20044a",
+                "type": "leaf",
+                "state": {
+                  "type": "empty",
+                  "state": {},
+                  "icon": "lucide-file",
+                  "title": "新标签页"
+                }
               },
-              "icon": "lucide-file",
-              "title": "C++期末试卷"
-            }
-          },
-          {
-            "id": "4c6993a9f1bab5e1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/C++期末试卷.md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "9957fcc61fd6a374",
+                "type": "leaf",
+                "state": {
+                  "type": "empty",
+                  "state": {},
+                  "icon": "lucide-file",
+                  "title": "新标签页"
+                }
               },
-              "icon": "lucide-file",
-              "title": "C++期末试卷"
-            }
-          },
-          {
-            "id": "9ffef34c0978cd02",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/C++期末试卷.md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "4c6993a9f1bab5e1",
+                "type": "leaf",
+                "state": {
+                  "type": "empty",
+                  "state": {},
+                  "icon": "lucide-file",
+                  "title": "新标签页"
+                }
               },
-              "icon": "lucide-file",
-              "title": "C++期末试卷"
-            }
-          },
-          {
-            "id": "69ba5a6fb40fc01c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/C++期末上机模拟_学生卷(1).md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "69ba5a6fb40fc01c",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "file:C:/Users/youmo/Desktop/C++期末上机模拟_学生卷(1).md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "C++期末上机模拟_学生卷(1)"
+                }
               },
-              "icon": "lucide-file",
-              "title": "C++期末上机模拟_学生卷(1)"
-            }
-          },
-          {
-            "id": "e74212e3db7f78f0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/C++期末上机模拟_学生卷(1).md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "d59b984ded9c7572",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "file:C:/Users/youmo/Desktop/C++期末上机模拟_学生卷(1).md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "C++期末上机模拟_学生卷(1)"
+                }
               },
-              "icon": "lucide-file",
-              "title": "C++期末上机模拟_学生卷(1)"
-            }
-          },
-          {
-            "id": "d59b984ded9c7572",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/C++期末上机模拟_学生卷(1).md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "ba523a0751c95e3d",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "学习计算机（简略版）/一.软件开发流程.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "一.软件开发流程"
+                }
               },
-              "icon": "lucide-file",
-              "title": "C++期末上机模拟_学生卷(1)"
-            }
-          },
-          {
-            "id": "ba523a0751c95e3d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "学习计算机（简略版）/一.软件开发流程.md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "dde452efaa917c69",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "学习计算机（简略版）/4.乱码 三元运算符 正则表达式.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "4.乱码 三元运算符 正则表达式"
+                }
               },
-              "icon": "lucide-file",
-              "title": "一.软件开发流程"
-            }
-          },
-          {
-            "id": "dde452efaa917c69",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "学习计算机（简略版）/4.乱码 三元运算符 正则表达式.md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "6eae5b23c3be1ab9",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "file:C:/Users/youmo/Desktop/程序设计练习二.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "程序设计练习二"
+                }
               },
-              "icon": "lucide-file",
-              "title": "4.乱码 三元运算符 正则表达式"
-            }
-          },
-          {
-            "id": "6eae5b23c3be1ab9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/程序设计练习二.md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "ea2355f6077f7ab4",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "file:C:/Users/youmo/Desktop/期中练习.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "期中练习"
+                }
               },
-              "icon": "lucide-file",
-              "title": "程序设计练习二"
-            }
-          },
-          {
-            "id": "ea2355f6077f7ab4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/期中练习.md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "7dd23608aecded3f",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "file:C:/Users/youmo/Desktop/程序设计---讲解师/期中练习.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "期中练习"
+                }
               },
-              "icon": "lucide-file",
-              "title": "期中练习"
-            }
-          },
-          {
-            "id": "7dd23608aecded3f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/程序设计---讲解师/期中练习.md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "6cfdad57b5ad9a26",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "学习计算机（简略版）/2.编译型语言与解释型语言.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "2.编译型语言与解释型语言"
+                }
               },
-              "icon": "lucide-file",
-              "title": "期中练习"
-            }
-          },
-          {
-            "id": "6cfdad57b5ad9a26",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "学习计算机（简略版）/2.编译型语言与解释型语言.md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "451f0fda73b3ec2a",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "file:C:/Users/youmo/Desktop/python基础语法.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "python基础语法"
+                }
               },
-              "icon": "lucide-file",
-              "title": "2.编译型语言与解释型语言"
-            }
-          },
-          {
-            "id": "451f0fda73b3ec2a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/python基础语法.md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "bc75d5aec392bdb5",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "file:C:/Users/youmo/Desktop/python基础语法.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "python基础语法"
+                }
               },
-              "icon": "lucide-file",
-              "title": "python基础语法"
-            }
-          },
-          {
-            "id": "bc75d5aec392bdb5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/python基础语法.md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "fcd310457a8839f4",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "file:C:/Users/youmo/Desktop/python基础语法.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "python基础语法"
+                }
               },
-              "icon": "lucide-file",
-              "title": "python基础语法"
-            }
-          },
-          {
-            "id": "fcd310457a8839f4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/python基础语法.md",
-                "mode": "source",
-                "source": false
+              {
+                "id": "1ca6760608707a77",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "file:C:/Users/youmo/Desktop/程序设计---讲解师/C++期中总结.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "C++期中总结"
+                }
               },
-              "icon": "lucide-file",
-              "title": "python基础语法"
-            }
-          },
-          {
-            "id": "1ca6760608707a77",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "file:C:/Users/youmo/Desktop/程序设计---讲解师/C++期中总结.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "C++期中总结"
-            }
-          },
-          {
-            "id": "10320e373474ff41",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "习概pre/芯片封锁下中国AI的破局之道 --- 板块二.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "芯片封锁下中国AI的破局之道 --- 板块二"
-            }
+              {
+                "id": "10320e373474ff41",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "习概pre/芯片封锁下中国AI的破局之道 --- 板块二.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "芯片封锁下中国AI的破局之道 --- 板块二"
+                }
+              }
+            ],
+            "currentTab": 5
           }
         ],
-        "currentTab": 14
+        "direction": "horizontal"
       }
     ],
     "direction": "vertical"
@@ -540,9 +527,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d59b984ded9c7572",
+  "active": "e74212e3db7f78f0",
   "lastOpenFiles": [
     "file:C:/Users/youmo/Desktop/程序设计---讲解师/C++内存&指针(1).md",
+    "file:C:/Users/youmo/Desktop/C++期末上机模拟_学生卷(1).md",
     "file:C:/Users/youmo/Desktop/C++期末试卷.md",
     "习概pre/芯片封锁下中国AI的破局之道 --- 板块二.md",
     "TEST/test1/测试test-markdown学习测试.md",
